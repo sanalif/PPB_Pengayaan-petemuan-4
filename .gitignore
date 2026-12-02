@@ -13,3 +13,8 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Generated files and local settings
+/.gradle/
+/build/
+/app/build/
